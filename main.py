@@ -24,6 +24,10 @@ APOLOGY = (
 def main():
     # The entry is exactly one sentence: one period, at the end.
     assert APOLOGY.count(".") == 1 and APOLOGY.endswith(".")
+    import os
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w") as f:
+        f.write(APOLOGY + "\n")
     print(APOLOGY)
 
 
